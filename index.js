@@ -221,7 +221,7 @@ const ans = {
 
 async function getMenu() {
     try {
-        const response = await fetch("https://raw.githubusercontent.com/NaftaliSaliha/koda-b11-weekly1/36fdc9e19534e37815aa88c2f0b78b7ac02a8a33/menu.json")
+        const response = await fetch("https://raw.githubusercontent.com/NaftaliSaliha/koda-b11-weekly1/e35204a8c2f55880ab00234e8c91f3285de6a9d3/menu.json")
         const data = await response.json()
         return data
     } catch (error) {
