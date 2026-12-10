@@ -1,0 +1,85 @@
+[
+  {
+    "category": "Sambal Series",
+    "items": [
+      { "name": "Chicken Tender", "price": 48000 },
+      { "name": "Chicken Rice Combo", "price": 50000 },
+      { "name": "Chicken Tender Rice Combo", "price": 63000 }
+    ]
+  },
+  {
+    "category": "Food of The Month",
+    "items": [
+      { "name": "Special 9 Pcs Fried Chicken", "price": 220000 },
+      { "name": "Wendy's 120K Treat - Fries Edition", "price": 213000 }
+    ]
+  },
+  {
+    "category": "B1G1 & Best Seller",
+    "items": [
+      { "name": "Cheeseburger Party", "price": 150000 },
+      { "name": "Nanban Burger Twins", "price": 108000 },
+      { "name": "Burger Pair", "price": 84000 },
+      { "name": "Triple Crunch Rice", "price": 106000 },
+      { "name": "Chicken Potato Mix", "price": 109000 },
+      { "name": "Potato Pair", "price": 110000 },
+      { "name": "Epic Crunch 5 Pcs", "price": 128000 },
+      { "name": "Loaded Potato & Crunch", "price": 134000 }
+    ]
+  },
+  {
+    "category": "The Daily Savers",
+    "items": [
+      { "name": "Savory Duo", "price": 72000 },
+      { "name": "Snack Attack", "price": 89000 },
+      { "name": "Potato Mix", "price": 123000 },
+      { "name": "Trio Meal", "price": 134000 },
+      { "name": "Cheesy Mix", "price": 111000 },
+      { "name": "Dave's Epic Combo", "price": 106000 },
+      { "name": "Wendy's Big Feast", "price": 173000 }
+    ]
+  },
+  {
+    "category": "Signature Burger",
+    "items": [
+      { "name": "Single Dave's", "price": 75000 },
+      { "name": "Double Dave's", "price": 112000 },
+      { "name": "Classic Chicken Burger", "price": 56000 },
+      { "name": "Spicy Nanban Chicken Burger", "price": 54000 },
+      { "name": "Combo Medium Single Dave's", "price": 102000 },
+      { "name": "Combo Medium Double Dave's", "price": 139000 },
+      { "name": "Combo Medium Classic Chicken Burger", "price": 82000 }
+    ]
+  },
+  {
+    "category": "Bone In Chicken",
+    "items": [
+      { "name": "1 Pc Fried Chicken", "price": 28000 },
+      { "name": "5 Pc Fried Chicken", "price": 120000 },
+      { "name": "9 Pc Fried Chicken", "price": 221000 },
+      { "name": "Combo 1 Chicken", "price": 48000 },
+      { "name": "Combo 2 Chicken", "price": 66000 }
+    ]
+  },
+  {
+    "category": "Real Side",
+    "items": [
+      { "name": "Spicy Nanban Chicken Rice Bowl", "price": 40700 },
+      { "name": "French Fries Medium", "price": 31000 },
+      { "name": "French Fries Large", "price": 34000 },
+      { "name": "Rice", "price": 11000 },
+      { "name": "Chicken Strips", "price": 27500 }
+    ]
+  },
+  {
+    "category": "Drink",
+    "items": [
+      { "name": "Coca-Cola 160z Medium", "price": 14400 },
+      { "name": "Fanta 160z Medium", "price": 14400 },
+      { "name": "Sprite 160z Medium", "price": 14400 },
+      { "name": "Jasmin Tea 160z Medium", "price": 14400 },
+      { "name": "Coca-Cola Can Small", "price": 21600 },
+      { "name": "Minute Maid Pulpy Orange", "price": 17600 }
+    ]
+  }
+]
