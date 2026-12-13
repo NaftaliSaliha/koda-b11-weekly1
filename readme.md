@@ -19,6 +19,25 @@ Program pemesanan makanan berbasis JavaScript yang memungkinkan pengguna melihat
 - **Kembalian**: Menghitung uang kembalian secara otomatis
 - **Histori Pemesanan**: Menampilkan riwayat transaksi beserta detail item, informasi pembayaran, dan kembalian
 
+## Alur Pemesanan
+1. **Menampilkan Menu Utama** – Program menampilkan empat pilihan: Daftar Menu, Cek Keranjang, Histori Pesanan, dan Keluar.
+2. **Memilih Kategori Menu** – Pilih Daftar Menu untuk menampilkan kategori makanan yang tersedia. Data menu diambil dari file `menu.json`.
+3. **Memilih Makanan** – Pilih salah satu kategori untuk menampilkan daftar makanan beserta harganya.
+4. **Memasukkan Kuantitas** – Pilih makanan yang diinginkan dan masukkan jumlah pesanan. Program akan memvalidasi pilihan dan kuantitas yang dimasukkan.
+5. **Menambahkan ke Keranjang** – Makanan yang dipilih akan ditambahkan ke keranjang. Jika makanan sudah ada, jumlah kuantitasnya akan diperbarui.
+6. **Melanjutkan Pemesanan** – Program memberikan pilihan untuk memilih menu lainnya. Jika memilih ya, proses pemilihan makanan akan diulang.
+7. **Melihat Keranjang** – Program menampilkan daftar pesanan, harga, kuantitas, subtotal, dan total pembayaran.
+8. **Konfirmasi Pesanan** – Pengguna dapat memilih untuk melanjutkan ke proses checkout atau membatalkan pembuatan pesanan. Jika checkout dibatalkan, isi keranjang tetap tersimpan.
+9. **Proses Pembayaran** – Pengguna memasukkan nominal pembayaran. Program memvalidasi nominal dan meminta pengguna memasukkan kembali jika pembayaran tidak valid atau kurang dari total pesanan.
+10. **Menyelesaikan Transaksi** – Jika pembayaran mencukupi, program membuat ID transaksi, mencatat tanggal pesanan, menyimpan data ke histori pesanan, dan menghitung uang kembalian.
+11. **Menampilkan Detail Pembayaran** – Program menampilkan ID transaksi, tanggal, total pesanan, nominal pembayaran, dan uang kembalian.
+12. **Kembali ke Menu Utama** – Setelah proses selesai, pengguna kembali ke menu utama untuk melakukan pemesanan baru, mengecek keranjang, atau melihat histori pesanan.
+
+### Pilihan Menu Lainnya
+- **Cek Keranjang:** Menampilkan isi keranjang dan memberikan pilihan untuk langsung melanjutkan ke checkout.
+- **Histori Pesanan:** Menampilkan daftar transaksi yang telah berhasil diselesaikan beserta detailnya.
+- **Keluar:** Mengakhiri program.
+
 ## Flowchart Alur Program
 ```mermaid
 flowchart TD
