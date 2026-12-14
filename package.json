@@ -1,0 +1,37 @@
+{
+  "name": "koda-b11-weekly2",
+  "version": "1.0.0",
+  "description": "A simple Wendy's food ordering application built with JavaScript and Node.js, featuring menu browsing, shopping cart, checkout, payment validation, and order history.",
+  "keywords": [
+    "JavaScript",
+    "Node.js",
+    "ESlint"
+  ],
+  "homepage": "https://github.com/NaftaliSaliha/koda-b11-weekly1#readme",
+  "bugs": {
+    "url": "https://github.com/NaftaliSaliha/koda-b11-weekly1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NaftaliSaliha/koda-b11-weekly1.git"
+  },
+  "license": "MIT",
+  "author": "Naftali Riza Lucieta Saliha",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "lint": "eslint src/*.js index.js",
+    "lint:fix": "eslint src/*.js index.js --fix"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
+  },
+  "dependencies": {
+    "chalk": "^6.0.1"
+  }
+}
